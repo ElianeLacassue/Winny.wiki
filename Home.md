@@ -1,0 +1,2 @@
+Moi c’est Eliane, fraîchement retraitée, j’ai travaillé 30 ans dans le secteur de la finance. Pour cette nouvelle vie, je ne voulais pas rester sans rien faire et de l’argent gagné pas trop durement était le bienvenu ! Pour acheter des cadeaux pour mes petits-enfants ou simplement pour me faire plaisir sans que cela ne devienne une contrainte, évidemment !
+[Site web](http://www.gagner-argent-facile.net/)
